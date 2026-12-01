@@ -1,0 +1,9 @@
+bin/
+obj/
+publish/
+app.zip
+.dotnet-cli/
+.vs/
+.vscode/
+*.user
+*.suo
